@@ -28,7 +28,7 @@ var resourceCategories = []struct {
 	// Internet/NAT/Service gateway merged into one list — followed by each
 	// type on its own, for picking just one.
 	{"Gateways", []string{"gateway", "igw", "nat-gateway", "service-gateway"}},
-	{"Storage", []string{"file-system", "bucket"}},
+	{"Storage", []string{"block-volume", "boot-volume", "file-system", "bucket"}},
 	{"Containers", []string{"oke", "oke-node-pool"}},
 	{"Database", []string{"db-system", "adb", "mysql", "exadata", "exascale"}},
 	// Compartment is last, not first — global scope ("c") already lets

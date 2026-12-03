@@ -30,6 +30,8 @@ func All(f *clients.Factory) []Resource {
 		NewLbPathRouteSetResource(f),
 		NewLbCertificateResource(f),
 		NewLbHostnameResource(f),
+		NewBlockVolumeResource(f),
+		NewBootVolumeResource(f),
 		NewFileSystemResource(f),
 		NewBucketResource(f),
 		NewOkeResource(f),

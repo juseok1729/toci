@@ -128,6 +128,8 @@ func TestResourcePickerItemsMatchesOCIAbbreviations(t *testing.T) {
 		{"bm", "instance"},
 		{"os", "bucket"},
 		{"fss", "file-system"},
+		{"bv", "block-volume"},
+		{"bv", "boot-volume"},
 		{"adw", "adb"},
 		{"atp", "adb"},
 		{"exacs", "exadata"},
